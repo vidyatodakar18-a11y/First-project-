@@ -1,0 +1,825 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website showcasing skills, projects, education, and achievements.">
+  <title>Vidya Todakar | Personal Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons (for social/media icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- =========================
+       HEADER / NAVIGATION
+       ========================= -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#home" aria-label="Go to home">
+        <span class="logo-mark">&lt;/&gt;</span> Vidya <span class="accent">Todakar</span>
+      </a>
+
+      <!-- CSS-only mobile menu toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================
+         HOME / HERO SECTION
+         ========================= -->
+    <section id="home" class="hero section">
+      <div class="hero-bg-glow glow-1"></div>
+      <div class="hero-bg-glow glow-2"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Welcome to my portfolio
+          </p>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Vidya Todakar</span>
+          </h1>
+          <p class="hero-subtitle">Aspiring Software Developer &amp; Machine Learning Enthusiast</p>
+          <p class="hero-description">
+            I'm a passionate student developer who loves turning ideas into clean, meaningful digital
+            experiences. I enjoy building smart solutions with code, exploring data, and continuously
+            learning new technologies to grow as a professional in the tech world.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <!-- Replace "resume.pdf" with the path to your actual resume file -->
+            <a href="resume.pdf" class="btn btn-outline" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="socials-label">Find me on</span>
+            <div class="social-links">
+              <!-- Replace # with your actual profile URLs -->
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram profile">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <div class="profile-ring"></div>
+            <!-- Personal profile photo -->
+            <img
+              src="images/profile.jpeg"
+              alt="Portrait of Vidya Todakar"
+              class="profile-photo"
+            >
+            <div class="floating-badge badge-top">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              <span>Developer</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <i class="fa-solid fa-brain" aria-hidden="true"></i>
+              <span>ML Enthusiast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll down</span>
+      </a>
+    </section>
+
+    <!-- =========================
+         ABOUT SECTION
+         ========================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">Get to know me</p>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            A curious mind driven by creativity, logic, and a passion for building impactful technology.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-wrap">
+            <div class="about-image-card">
+              <!-- Replace the src below with your own photo, e.g. "images/about.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=1000&fit=crop"
+                alt="Workspace representing my passion for programming"
+                class="about-photo"
+              >
+              <div class="about-experience">
+                <span class="exp-number">10+</span>
+                <span class="exp-text">Projects &amp;<br>Learning Milestones</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="about-lead">
+              I'm a dedicated student and aspiring software developer with a strong interest in
+              programming, problem-solving, and intelligent systems.
+            </p>
+            <p>
+              I am currently pursuing my degree in Computer Science, where I have built a solid foundation
+              in software development, data structures, and modern technologies. My academic journey has
+              fueled my curiosity and motivated me to explore how technology can solve real-world problems.
+            </p>
+            <p>
+              I am particularly passionate about <strong>Machine Learning</strong> and
+              <strong>Data Science</strong>, and I enjoy working on projects that combine analytical
+              thinking with creativity. From building predictive models to designing clean web interfaces,
+              I love every step of the process of bringing an idea to life.
+            </p>
+            <p>
+              My career goal is to become a skilled software developer who creates reliable, user-friendly,
+              and impactful solutions. I believe in continuous learning, teamwork, and writing code that
+              makes a difference.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <div>
+                  <h4>Education</h4>
+                  <p>Diploma in Computer Science &amp; Engineering</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <h4>Location</h4>
+                  <p>Borgaon, Tal: Nippani, India</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-bullseye"></i></span>
+                <div>
+                  <h4>Career Goal</h4>
+                  <p>Software Developer / ML Engineer</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-language"></i></span>
+                <div>
+                  <h4>Languages</h4>
+                  <p>English, Hindi</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn-primary">
+              <span>Let's Connect</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SKILLS SECTION
+         ========================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">What I know</p>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            A blend of programming, web development, and data-focused skills that I keep sharpening every day.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+              <span class="skill-percent">95%</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic, accessible markup for well-structured web pages.</p>
+            <div class="progress-track" aria-label="HTML proficiency 95%">
+              <div class="progress-bar" style="width: 95%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 2 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+              <span class="skill-percent">90%</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Modern layouts, responsive design, and smooth animations.</p>
+            <div class="progress-track" aria-label="CSS proficiency 90%">
+              <div class="progress-bar" style="width: 90%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 3 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+              <span class="skill-percent">88%</span>
+            </div>
+            <h3>Python</h3>
+            <p>Scripting, automation, data analysis, and ML workflows.</p>
+            <div class="progress-track" aria-label="Python proficiency 88%">
+              <div class="progress-bar" style="width: 88%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 4 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <h3>Java</h3>
+            <p>Object-oriented programming and robust application logic.</p>
+            <div class="progress-track" aria-label="Java proficiency 80%">
+              <div class="progress-bar" style="width: 80%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 5 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+              <span class="skill-percent">82%</span>
+            </div>
+            <h3>C Programming</h3>
+            <p>Strong fundamentals in memory, logic, and problem solving.</p>
+            <div class="progress-track" aria-label="C Programming proficiency 82%">
+              <div class="progress-bar" style="width: 82%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 6 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-solid fa-robot"></i></div>
+              <span class="skill-percent">78%</span>
+            </div>
+            <h3>Machine Learning</h3>
+            <p>Building predictive models and understanding ML algorithms.</p>
+            <div class="progress-track" aria-label="Machine Learning proficiency 78%">
+              <div class="progress-bar" style="width: 78%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 7 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <h3>Data Science</h3>
+            <p>Data cleaning, visualization, and insight-driven analysis.</p>
+            <div class="progress-track" aria-label="Data Science proficiency 80%">
+              <div class="progress-bar" style="width: 80%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 8 -->
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+              <span class="skill-percent">85%</span>
+            </div>
+            <h3>SQL</h3>
+            <p>Querying, managing, and organizing relational databases.</p>
+            <div class="progress-track" aria-label="SQL proficiency 85%">
+              <div class="progress-bar" style="width: 85%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         EDUCATION SECTION
+         ========================= -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">My journey</p>
+          <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+          <p class="section-subtitle">
+            The academic foundation that shaped my technical skills and passion for technology.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <article class="timeline-item">
+            <div class="timeline-marker">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2024 - 2027</span>
+              <h3>Diploma in Computer Science &amp; Engineering</h3>
+              <h4>Computer Science &amp; Engineering</h4>
+              <p class="timeline-place">
+                <i class="fa-solid fa-building-columns"></i>
+                199 Government Polytechnic Sadalga, Tal: Chikkodi, Dist: Belagavi
+              </p>
+              <p>
+                Pursuing a Diploma in Computer Science and Engineering, building a strong foundation in
+                programming, data structures, databases, web technologies, and software development.
+                Actively learning through practical projects and hands-on technical training.
+              </p>
+              <div class="timeline-tags">
+                <span>Diploma</span>
+                <span>Computer Science</span>
+                <span>Programming &amp; Projects</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline Item 3 -->
+          <article class="timeline-item">
+            <div class="timeline-marker">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2022 - 2023</span>
+              <h3>Secondary Education (Class X)</h3>
+              <h4>General Curriculum</h4>
+              <p class="timeline-place">
+                <i class="fa-solid fa-school"></i>
+                K. S. Patil High School, Borgaon, Tal: Nippani
+              </p>
+              <p>
+                Completed secondary education with a solid academic record, building discipline,
+                curiosity, and a growing enthusiasm for problem-solving and technology.
+              </p>
+              <div class="timeline-tags">
+                <span>General Curriculum</span>
+                <span>Strong Foundation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+         PROJECTS SECTION
+         ========================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">What I've built</p>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            A selection of projects that reflect my learning, problem-solving skills, and interest in real-world applications.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-image">
+              <!-- Replace with your own project screenshot: "images/project-hospital.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&h=600&fit=crop"
+                alt="Hospital data dashboard representing stay duration prediction project"
+              >
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" aria-label="View Hospital Stay Duration Prediction project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Machine Learning</p>
+              <h3>Hospital Stay Duration Prediction</h3>
+              <p>
+                Built a machine learning model to predict the length of hospital stays based on patient
+                and admission data, helping improve resource planning and patient care insights.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>Pandas</span>
+                <span>ML</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-small btn-primary">View Project</a>
+                <a href="#" class="btn btn-small btn-outline">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-image">
+              <!-- Replace with your own project screenshot: "images/project-cyber.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&h=600&fit=crop"
+                alt="Cybersecurity concept representing cyber attack detection project"
+              >
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" aria-label="View Cyber Attack Detection project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Machine Learning / Security</p>
+              <h3>Cyber Attack Detection</h3>
+              <p>
+                Developed a classification system using the Random Forest algorithm to detect potential
+                cyber attacks from network data, improving threat identification accuracy.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Random Forest</span>
+                <span>Scikit-learn</span>
+                <span>Data Analysis</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-small btn-primary">View Project</a>
+                <a href="#" class="btn btn-small btn-outline">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-image">
+              <!-- Replace with your own project screenshot: "images/project-rainfall.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1501691223387-dd0500403074?w=900&h=600&fit=crop"
+                alt="Rainfall and weather visualization representing rainfall analysis project"
+              >
+              <div class="project-overlay">
+                <a href="#" class="overlay-btn" aria-label="View Rainfall Analysis project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Data Analysis</p>
+              <h3>Rainfall Analysis using Python</h3>
+              <p>
+                Analyzed rainfall datasets to uncover patterns and trends through data cleaning,
+                visualization, and exploratory analysis, presenting insights in a clear and meaningful way.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Data Science</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-small btn-primary">View Project</a>
+                <a href="#" class="btn btn-small btn-outline">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 4 -->
+          <article class="project-card">
+            <div class="project-image">
+              <!-- Replace with your own project screenshot: "images/project-portfolio.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=900&h=600&fit=crop"
+                alt="Modern website design representing personal portfolio project"
+              >
+              <div class="project-overlay">
+                <a href="#home" class="overlay-btn" aria-label="View Personal Portfolio Website project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-category">Web Development</p>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Designed and developed a modern, responsive personal portfolio website to showcase my
+                skills, education, projects, and achievements with a clean and professional UI.
+              </p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Flexbox</span>
+                <span>Grid</span>
+              </div>
+              <div class="project-actions">
+                <a href="#home" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="#" class="btn btn-small btn-outline">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         CERTIFICATES SECTION
+         ========================= -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">My achievements</p>
+          <h2 class="section-title">Certificates <span class="gradient-text">&amp; Awards</span></h2>
+          <p class="section-subtitle">
+            Certifications and accomplishments that highlight my commitment to continuous learning.
+          </p>
+        </div>
+
+        <div class="certificates-grid">
+          <!-- Certificate Card 1 -->
+          <article class="certificate-card">
+            <div class="certificate-image">
+              <!-- Your certificate image (saved in images/certificate-1.jpeg) -->
+              <img
+                src="images/certificate-1.jpeg"
+                alt="Vidya Todakar certificate"
+                style="object-fit: contain; background: #ffffff;"
+              >
+              <div class="certificate-badge">
+                <i class="fa-solid fa-award"></i>
+              </div>
+            </div>
+            <div class="certificate-content">
+              <p class="certificate-issuer"><i class="fa-solid fa-certificate"></i> Certificate / Achievement</p>
+              <h3>My Certificate</h3>
+              <p>A proud achievement highlighting my learning and dedication. (You can edit this title and description to match the certificate.)</p>
+            </div>
+          </article>
+
+          <!-- Certificate Card 2 -->
+          <article class="certificate-card">
+            <div class="certificate-image">
+              <!-- Replace with your certificate image: "images/cert-ml.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=560&fit=crop"
+                alt="Machine learning certificate preview"
+              >
+              <div class="certificate-badge">
+                <i class="fa-solid fa-award"></i>
+              </div>
+            </div>
+            <div class="certificate-content">
+              <p class="certificate-issuer"><i class="fa-solid fa-certificate"></i> Coursera / Online Platform</p>
+              <h3>Machine Learning Foundations</h3>
+              <p>Gained hands-on knowledge of core ML concepts, models, and evaluation techniques.</p>
+            </div>
+          </article>
+
+          <!-- Certificate Card 3 -->
+          <article class="certificate-card">
+            <div class="certificate-image">
+              <!-- Replace with your certificate image: "images/cert-datascience.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=560&fit=crop"
+                alt="Data science certificate preview"
+              >
+              <div class="certificate-badge">
+                <i class="fa-solid fa-award"></i>
+              </div>
+            </div>
+            <div class="certificate-content">
+              <p class="certificate-issuer"><i class="fa-solid fa-certificate"></i> Udemy / Online Platform</p>
+              <h3>Data Science with Python</h3>
+              <p>Explored data analysis, visualization, and practical data science workflows.</p>
+            </div>
+          </article>
+
+          <!-- Certificate Card 4 -->
+          <article class="certificate-card">
+            <div class="certificate-image">
+              <!-- Replace with your certificate image: "images/cert-web.jpg" -->
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=560&fit=crop"
+                alt="Web development certificate preview"
+              >
+              <div class="certificate-badge">
+                <i class="fa-solid fa-award"></i>
+              </div>
+            </div>
+            <div class="certificate-content">
+              <p class="certificate-issuer"><i class="fa-solid fa-certificate"></i> freeCodeCamp / Online Platform</p>
+              <h3>Responsive Web Design</h3>
+              <p>Built responsive, accessible web pages using modern HTML and CSS techniques.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="certificates-note">
+          <i class="fa-solid fa-circle-info"></i>
+          Tip: Replace the placeholder images above with photos or screenshots of your real certificates.
+        </p>
+      </div>
+    </section>
+    <!-- =========================
+         CONTACT SECTION
+         ========================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">Get in touch</p>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Have a question, opportunity, or just want to say hello? I'd love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Let's build something great together</h3>
+            <p>
+              I'm open to internships, projects, collaborations, and learning opportunities.
+              Feel free to reach out and I'll get back to you as soon as possible.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="contact-card-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h4>Email</h4>
+                  <!-- Replace with your real email address -->
+                  <a href="mailto:vidyatodakar18@gmail.com">vidyatodakar18@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-card-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h4>Location</h4>
+                  <p>Borgaon, Tal: Nippani, India</p>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-card-icon">
+                  <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <div>
+                  <h4>Status</h4>
+                  <p>Open to opportunities</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <p class="contact-socials-label">Connect with me</p>
+              <div class="social-links">
+                <!-- Replace # with your actual profile URLs -->
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <!-- 
+              This is a front-end-only form (HTML/CSS only, no backend).
+              To make it functional, connect it to a service like Formspree:
+              <form action="https://formspree.io/f/yourFormId" method="POST">
+            -->
+            <form class="contact-form" action="#" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Full Name</label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+              <p class="form-note">* This demo form is front-end only. Connect it to a form service to receive messages.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <span class="logo-mark">&lt;/&gt;</span> Vidya <span class="accent">Todakar</span>
+        </a>
+        <p>
+          A passionate student and aspiring software developer, building meaningful solutions through code.
+        </p>
+        <div class="social-links">
+          <!-- Replace # with your actual profile URLs -->
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <!-- Replace with your real details -->
+          <li><a href="mailto:vidyatodakar18@gmail.com">vidyatodakar18@gmail.com</a></li>
+          <li><span>Borgaon, Tal: Nippani, India</span></li>
+          <li><span>Open to opportunities</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Vidya Todakar. All rights reserved.</p>
+      <p>Designed &amp; built with <span class="heart">&#10084;</span> using HTML &amp; CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
